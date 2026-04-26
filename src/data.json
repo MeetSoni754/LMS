@@ -1,0 +1,110 @@
+{
+  "courses": {
+    "course1": {
+      "title": "Modern React",
+      "price": 99,
+      "tag": "React",
+      "level": "Intermediate",
+      "createdBy": "teacher@demo.com"
+    },
+    "course2": {
+      "title": "JavaScript Basics",
+      "price": 49,
+      "tag": "JavaScript",
+      "level": "Beginner",
+      "createdBy": "teacher@demo.com"
+    },
+    "course3": {
+      "title": "UI UX Design",
+      "price": 79,
+      "tag": "UI/UX",
+      "level": "Beginner",
+      "createdBy": "admin@demo.com"
+    },
+    "course4": {
+      "title": "Advanced React Hooks",
+      "price": 120,
+      "tag": "React",
+      "level": "Advanced",
+      "createdBy": "teacher@demo.com"
+    },
+    "course5": {
+      "title": "Node.js API Development",
+      "price": 110,
+      "tag": "JavaScript",
+      "level": "Intermediate",
+      "createdBy": "admin@demo.com"
+    },
+
+    "course6": {
+      "title": "Python for Beginners",
+      "price": 59,
+      "tag": "Python",
+      "level": "Beginner",
+      "createdBy": "teacher@demo.com"
+    },
+    "course7": {
+      "title": "Advanced Python Programming",
+      "price": 130,
+      "tag": "Python",
+      "level": "Advanced",
+      "createdBy": "admin@demo.com"
+    },
+    "course8": {
+      "title": "Full Stack Web Development",
+      "price": 150,
+      "tag": "Full Stack",
+      "level": "Intermediate",
+      "createdBy": "teacher@demo.com"
+    },
+    "course9": {
+      "title": "MongoDB Essentials",
+      "price": 70,
+      "tag": "Database",
+      "level": "Beginner",
+      "createdBy": "admin@demo.com"
+    },
+    "course10": {
+      "title": "DevOps Fundamentals",
+      "price": 140,
+      "tag": "DevOps",
+      "level": "Intermediate",
+      "createdBy": "teacher@demo.com"
+    },
+    "course11": {
+      "title": "Docker & Kubernetes",
+      "price": 160,
+      "tag": "DevOps",
+      "level": "Advanced",
+      "createdBy": "admin@demo.com"
+    },
+    "course12": {
+      "title": "TypeScript Mastery",
+      "price": 95,
+      "tag": "TypeScript",
+      "level": "Intermediate",
+      "createdBy": "teacher@demo.com"
+    },
+    "course13": {
+      "title": "Next.js Complete Guide",
+      "price": 125,
+      "tag": "React",
+      "level": "Advanced",
+      "createdBy": "admin@demo.com"
+    },
+    "course14": {
+      "title": "GraphQL Basics",
+      "price": 85,
+      "tag": "API",
+      "level": "Beginner",
+      "createdBy": "teacher@demo.com"
+    },
+    "course15": {
+      "title": "System Design Fundamentals",
+      "price": 180,
+      "tag": "Architecture",
+      "level": "Advanced",
+      "createdBy": "admin@demo.com"
+    }
+  }
+}
